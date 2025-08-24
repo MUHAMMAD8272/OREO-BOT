@@ -1,9 +1,9 @@
-# Privacy Policy for [OcronBot]
+# Privacy Policy for [OREO BOT]
 
 
 
 ## 1. Introduction
-[OcronBot] is a Discord bot created to provide server management and entertainment features, including Economy, Giveaway, Ticket Panel, and Share Server commands.  
+[OREO BOT] is a Discord bot created to provide server management and entertainment features, including Economy, Giveaway, Ticket Panel, and Share Server commands.  
 We value your privacy and are committed to protecting your data. This Privacy Policy explains what data we collect, how we use it, and how users can manage their privacy.
 
 ---
